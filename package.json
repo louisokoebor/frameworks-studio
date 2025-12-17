@@ -1,0 +1,26 @@
+{
+  "name": "frameworks-studio-v1",
+  "version": "1.0.0",
+  "description": "Frameworks Studio site – Webflow export + Node + EJS + Contentful",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@contentful/rich-text-html-renderer": "^17.1.6",
+    "contentful": "^11.10.1",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.11"
+  },
+  "devDependencies": {
+    "contentful-migration": "^4.31.5"
+  }
+}
